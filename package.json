@@ -1,0 +1,22 @@
+{
+  "name": "bookstore-api",
+  "version": "1.0.0",
+  "description": "A RESTful API for managing a bookstore catalog",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "bookstore",
+    "rest"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

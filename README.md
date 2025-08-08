@@ -12,15 +12,13 @@ A RESTful API for managing a bookstore catalog built with Express.js.
 
 ## Installation
 
-```bash
+bash
 npm install
-```
 
 ## Running the Server
 
-```bash
+bash
 npm start
-```
 
 The server will start on port 3000.
 
@@ -36,7 +34,7 @@ The server will start on port 3000.
 
 ## Book Object Structure
 
-```json
+json
 {
   "id": 1,
   "title": "The Hobbit",
@@ -44,20 +42,21 @@ The server will start on port 3000.
   "genre": "Fantasy",
   "price": 15.99
 }
-```
 
 ## Testing
 
 ### Using Postman
+
 1. Import the `Bookstore_API.postman_collection.json` file into Postman
+
 2. Start the server with `npm start`
 3. Run the collection tests
 
 ### Manual Testing Examples
 
 **Add a new book:**
-```bash
-POST http://localhost:3000/books
+bash
+POST [http://localhost:3000/books]
 Content-Type: application/json
 
 {
@@ -66,21 +65,18 @@ Content-Type: application/json
   "genre": "Fantasy",
   "price": 15.99
 }
-```
 
 **Get all books:**
-```bash
-GET http://localhost:3000/books
-```
+bash
+GET [http://localhost:3000/books]
 
 **Get book by ID:**
-```bash
-GET http://localhost:3000/books/1
-```
+bash
+GET [http://localhost:3000/books/1]
 
 **Update a book:**
-```bash
-PUT http://localhost:3000/books/1
+bash
+PUT [http://localhost:3000/books/1]
 Content-Type: application/json
 
 {
@@ -89,9 +85,7 @@ Content-Type: application/json
   "genre": "Fantasy",
   "price": 18.99
 }
-```
 
 **Delete a book:**
-```bash
-DELETE http://localhost:3000/books/1
-```
+bash
+DELETE [http://localhost:3000/books/1]
